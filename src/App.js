@@ -77,11 +77,15 @@ function App() {
   }, [language]);
 
   const products = [  
+    { name: "Custom Photo Frame Flower", price: 25, image: "./Images/CustomPhotoFrameFlower.jpeg", category: "Decorative" },
+     { name: "Custom Photo Frame", price: 20, image: "./Images/CustomPhotoFrame.jpg", category: "Decorative" },
+    { name: "Bag Pen Holder", price: 15, image: "./Images/BagPenHolder.jpeg", category: "Decorative" },
+    { name: "Flowers (Choose One)", price: 15, image: "./Images/Flowers.jpeg", category: "Decorative" },
     { name: "Pokemon Keychain (Choose One)", price: 10, image: "./Images/pokemonKeyChain.jpeg", category: "Toys" },
     { name: "Pokeball Pen Holder", price: 40, image: "./Images/PokeballPenHolder.jpeg", category: "Toys" },
     { name: "Soccer Ball PiggyBox", price: 35, image: "./Images/SoccerPiggyBox.jpeg", category: "Toys" },
     { name: "One More Whisky?", price: 25, image: "./Images/OneMoreWhisky.webp", category: "Toys" },
-    { name: "Snoppy Book mark", price: 8, image: "./Images/Snoppy.jpeg", category: "Figurines" },
+    { name: "Snoppy Book mark", price: 8, image: "./Images/Snoppy.jpeg", category: "Utilities" },
     { name: "Coffee Clicker", price: 15, image: "./Images/CoffeeClicker.webp", category: "Fidgets" },
     { name: "Dumpling", price: 25, image: "./Images/BigDumpling.jpg", category: "Toys" },
     { name: "Dumpling Clicker", price: 12, image: "./Images/DumplingClicker.webp", category: "Fidgets" },
@@ -112,7 +116,7 @@ function App() {
     { name: "Supermarket CartCoin", price: 4, image: "./Images/SuperMarketCoin.jpg", category: "Utilities" },
     { name: "Hamsa", price: 6, image: "./Images/Hamsa.jpg", category: "Decorative" },
     { name: "Heart KeyChain", price: 6, image: "./Images/HeartKeyChain.jpg", category: "Decorative" },
-     { name: "Custom Photo Frame", price: 25, image: "./Images/CustomPhotoFrame.jpg", category: "Decorative" },
+    
     { name: "Gear Rhombo", price: 15, image: "./Images/Gear Rhombo.webp", category: "Fidgets" },
     { name: "Casino chips", price: 15, image: "./Images/Casino chips.webp", category: "Fidgets" },
     { name: "Spinner", price: 10, image: "./Images/spinner.webp", category: "Fidgets" },
