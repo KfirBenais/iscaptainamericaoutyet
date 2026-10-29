@@ -77,6 +77,10 @@ function App() {
   }, [language]);
 
   const products = [  
+    { name: "Birth Present Hot Balloon", price: 35, image: "./Images/BirthPresentHotBalloon.jpg", category: "Decorative" },
+    { name: "Birth Present", price: 35, image: "./Images/BirthPresent.webp", category: "Decorative" },
+    { name: "Name Keyboard Clicker", price: 15, image: "./Images/NameKeyboardClicker.webp", category: "Fidgets" },
+    { name: "Macaroon Clicker", price: 10, image: "./Images/MacaroonClicker.webp", category: "Fidgets" },
     { name: "Custom Photo Frame Flower", price: 25, image: "./Images/CustomPhotoFrameFlower.jpeg", category: "Decorative" },
      { name: "Custom Photo Frame", price: 20, image: "./Images/CustomPhotoFrame.jpg", category: "Decorative" },
     { name: "Bag Pen Holder", price: 15, image: "./Images/BagPenHolder.jpeg", category: "Decorative" },
@@ -102,7 +106,7 @@ function App() {
     { name: "Beyblade arena", price: 25, image: "./Images/Beyblade_arena.jpeg", category: "Toys" },
     { name: "Glasses Box", price: 25, image: "./Images/GlassesBox.jpeg", category: "Utilities" },
     { name: "Soda Can Opener", price: 5, image: "./Images/CanOpener.jpeg", category: "Utilities" },
-    { name: "Birth Present", price: 35, image: "./Images/BirthPresent.webp", category: "Decorative" },
+    
     { name: "Bag Clips", price: 2, image: "./Images/BagClips.jpg", category: "Utilities" },
     { name: "Bag Clips With Lid", price: 6, image: "./Images/BagClipsLid.jpeg", category: "Utilities" },
     { name: "Bunny Vortex", price: 10, image: "./Images/BunnyVortex.webp", category: "Fidgets" },
