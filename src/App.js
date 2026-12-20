@@ -39,7 +39,8 @@ const colorPalette = [
   { name: 'Black TPU', className: 'black-tpu' },
   { name: 'Maple Wood', className: 'maple-wood' },
   { name: 'WOOD', className: 'wood' },
-  { name: 'Pink Magenta', className: 'pink-magenta' }
+  { name: 'Pink Magenta', className: 'pink-magenta' },
+  { name: 'Pastel Pink', className: 'pastel-pink' }
 ];
 
 function App() {

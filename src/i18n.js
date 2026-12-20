@@ -294,7 +294,8 @@ export const colorLabels = {
     'Black TPU': 'Black TPU',
     'Maple Wood': 'Maple Wood',
     'WOOD': 'wood',
-    'Pink Magenta': 'Pink Magenta'
+    'Pink Magenta': 'Pink Magenta',
+    'Pastel Pink': 'Pastel Pink'
   },
   he: {
     'White': 'לבן',
@@ -319,7 +320,8 @@ export const colorLabels = {
     'Black TPU': 'TPU שחור',
     'Maple Wood': 'עץ מייפל',
     'WOOD': 'עץ',
-    'Pink Magenta': 'ורוד מגנטה'
+    'Pink Magenta': 'ורוד מגנטה',
+    'Pastel Pink': 'ורוד פסטל'
   }
 };
 
@@ -397,6 +399,7 @@ export const getColorStyle = (colorName) => {
     'Maple Wood':          { background: '#c8974e',                                                                                 color: '#ffffff' },
     'Baby Blue':           { background: '#89CFF0',                                                                                 color: '#1a3a5c' },
     'Pink Magenta':        { background: '#ff00aa',                                                                                 color: '#ffffff' },
+    'Pastel Pink':         { background: '#f8c8dc',                                                                                 color: '#6b2c47' },
   };
   return styles[colorName] || { background: '#f0f0f0', color: '#333' };
 };
