@@ -101,7 +101,7 @@ function App() {
     { name: "One More Whisky?", price: 25, image: "./Images/OneMoreWhisky.webp", category: "Toys" },
     { name: "Snoppy Book mark", price: 8, image: "./Images/Snoppy.jpeg", category: "Utilities" },
     { name: "Coffee Clicker", price: 15, image: "./Images/CoffeeClicker.webp", category: "Fidgets" },
-    { name: "Dumpling", price: 25, image: "./Images/BigDumpling.jpg", category: "Toys" },
+    { name: "Dumpling", price: 25, image: "./Images/BigDumpling.JPG", category: "Toys" },
     { name: "Dumpling Clicker", price: 12, image: "./Images/DumplingClicker.webp", category: "Fidgets" },
     { name: "Pikachu Spiderman", price: 30, image: "./Images/PikachuSpiderman.jpeg", category: "Figurines" },
     { name: "One Piece Set", price: 100, image: "./Images/OnePieceSet.jpeg", category: "Figurines" },
@@ -163,11 +163,11 @@ function App() {
     { name: "Pen Holder - Desk Organizer", price: 40, image: "./Images/PenHolder.jpg", category: "Utilities" },
     { name: "Mosquito Net Dual-Sided Tool", price: 6, image: "./Images/MosquitoNetTool.webp", category: "Utilities" },
     { name: "Coffee Accessories Organizer", price: 40, image: "./Images/CoffeeAccessoriesOrganizer.jpg", category: "Coffee World" },
-    { name: "WDT Tool", price: 20, image: "./Images/WDTTool.jpg", category: "Coffee World" },
+    { name: "WDT Tool", price: 20, image: "./Images/WDTTool.JPG", category: "Coffee World" },
     { name: "Eureka Mignon Dosing Funnel 58mm", price: 20, image: "./Images/EurekaMignonFunnel.jpg", category: "Coffee World" },
     { name: "Portafilter Tamper Station", price: 35, image: "./Images/PortafilterTamperStation.jpg", category: "Coffee World" },
-    { name: "Puck Screen Desk Holder", price: 20, image: "./Images/PuckScreenDeskHolder.jpg", category: "Coffee World" },
-    { name: "Puck Screen Magnetic Holder", price: 15, image: "./Images/PuckScreenMagneticHolder.jpg", category: "Coffee World" },
+    { name: "Puck Screen Desk Holder", price: 20, image: "./Images/PuckScreenDeskHolder.JPG", category: "Coffee World" },
+    { name: "Puck Screen Magnetic Holder", price: 15, image: "./Images/PuckScreenMagneticHolder.JPG", category: "Coffee World" },
     
   ];
 
