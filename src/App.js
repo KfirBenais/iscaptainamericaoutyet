@@ -77,7 +77,15 @@ function App() {
     }
   }, [language]);
 
-  const products = [  
+  const products = [
+    { name: "Moody Frog Fidget", price: 10, image: "./Images/MoodyFrog.jpg", category: "Fidgets" },
+    { name: "Moody Lion Fidget", price: 10, image: "./Images/MoodyLion.jpg", category: "Fidgets" },
+    { name: "Moody Owl Fidget", price: 10, image: "./Images/MoodyOwl.jpg", category: "Fidgets" },
+    { name: "Moody Elephant Fidget", price: 10, image: "./Images/MoodyElephant.jpg", category: "Fidgets" },
+    { name: "Moody Cat Fidget", price: 10, image: "./Images/MoodyCat.jpg", category: "Fidgets" },
+    { name: "Moody Chick Fidget", price: 10, image: "./Images/MoodyChick.jpg", category: "Fidgets" },
+    { name: "Vortex Dreidel", price: 10, image: "./Images/VortexDreidel.jpg", category: "Toys" },
+    { name: "5 to Midnight Clock Ornament", price: 10, image: "./Images/5ToMidnightClock.jpg", category: "Decorative" },
     { name: "Birth Present Hot Balloon", price: 35, image: "./Images/BirthPresentHotBalloon.jpg", category: "Decorative" },
     { name: "Birth Present", price: 35, image: "./Images/BirthPresent.webp", category: "Decorative" },
     { name: "Name Keyboard Clicker", price: 15, image: "./Images/NameKeyboardClicker.webp", category: "Fidgets" },
