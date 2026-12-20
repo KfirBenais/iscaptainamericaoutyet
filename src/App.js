@@ -6,6 +6,7 @@ import Checkout from './Checkout';
 import PrintRequestModal from './PrintRequestModal';
 import StarRating from './StarRating';
 import { generateReviews, getAverageRating } from './reviewsUtils';
+import { getProductDescription } from './productDescriptions';
 import {
   LanguageContext,
   translations,
@@ -337,6 +338,9 @@ function App() {
               </div>
               <div className="product-info">
                 <h3 className="product-name">{product.name}</h3>
+                {getProductDescription(product.name, language) && (
+                  <p className="product-description">{getProductDescription(product.name, language)}</p>
+                )}
                 {(() => {
                   const reviews = generateReviews(product.name);
                   const avg = getAverageRating(reviews);
@@ -400,6 +404,9 @@ function App() {
             </div>
             <div className="modal-info">
               <h2 className="modal-name">{selectedProduct.name}</h2>
+              {getProductDescription(selectedProduct.name, language) && (
+                <p className="modal-description">{getProductDescription(selectedProduct.name, language)}</p>
+              )}
               {(() => {
                 const reviews = generateReviews(selectedProduct.name);
                 const avg = getAverageRating(reviews);
