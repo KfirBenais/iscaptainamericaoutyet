@@ -79,7 +79,7 @@ function App() {
   }, [language]);
 
   const products = [
-    { name: "Spinning Gears Name Keychain", price: 8, image: "./Images/GearNameKeychain.jpg", category: "Fidgets" },
+    { name: "Spinning Gears Name Keychain", price: 8, image: "./Images/GearNameKeychain.webp", category: "Fidgets" },
     { name: "Moody Frog Fidget", price: 10, image: "./Images/MoodyFrog.jpg", category: "Fidgets" },
     { name: "Moody Lion Fidget", price: 10, image: "./Images/MoodyLion.jpg", category: "Fidgets" },
     { name: "Moody Owl Fidget", price: 10, image: "./Images/MoodyOwl.jpg", category: "Fidgets" },
