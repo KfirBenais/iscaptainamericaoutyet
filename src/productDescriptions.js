@@ -4,6 +4,10 @@
  * shows no description.
  */
 export const productDescriptions = {
+  'Spinning Gears Name Keychain': {
+    en: 'A name keychain with a spinning gear for every letter. Turn one gear and the whole name spins together. Printed in one piece, with no assembly.',
+    he: 'מחזיק מפתחות עם השם, וגלגל שיניים מסתובב לכל אות. מסובבים גלגל אחד וכל השם מסתובב יחד. מודפס בחתיכה אחת, בלי הרכבה.'
+  },
   'Moody Frog Fidget': {
     en: 'A frog fidget with two spinning eyes. Turn them to change its mood: angry, sad, surprised or sleepy. Also comes as a keychain.',
     he: 'פידג׳ט צפרדע עם שתי עיניים מסתובבות. מסובבים אותן ומשנים לה את מצב הרוח: כועסת, עצובה, מופתעת או ישנונית. יש גם גרסת מחזיק מפתחות.'
